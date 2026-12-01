@@ -8,7 +8,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 3. **Change control sur un système validé : rester validé sans tout re-valider** — angle : classer avant d'agir ; couvrir : classification des changements (mineur/majeur/urgence), évaluation d'impact (GxP, données, interfaces), effort de re-test proportionné, mise à jour de la matrice de traçabilité et de la documentation, revue périodique comme filet ; sources : GAMP 5, annexe 11 §10, 21 CFR 11.10(k).
 
 ## À écrire — automatisation
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+1. **Documents entrants : extraire les données sans les ressaisir** — angle : la ressaisie est la corvée la plus facile à automatiser et celle où l'erreur se voit le moins ; couvrir : ce que Peppol enlève déjà depuis l'obligation du 1er janvier 2026 et ce qu'il ne couvre pas, tri en trois piles (structuré, répétitif, rare), six champs par type de document, seuil de confiance et file de contrôle, RGPD art. 5 et 28 côté sous-traitant ; sources : efacture.belgium.be, peppol.org, EUR-Lex 2016/679, APD. (sujet choisi par la routine)
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
