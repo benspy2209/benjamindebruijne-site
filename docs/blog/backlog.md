@@ -11,12 +11,13 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
-1. **AI Act article 50 : dire que c'est une IA, marquer ce qui est généré** — angle : le volet transparence, qui porte quoi entre fournisseur et déployeur ; couvrir : les quatre obligations des paragraphes 1 à 4, l'échéance du 2 décembre 2026 pour le marquage des systèmes antérieurs au 2 août 2026, la dispense éditoriale du paragraphe 4 ; sources : règlement (UE) 2024/1689, lignes directrices Commission sur l'article 50 (juillet 2026), FAQ Commission, règlement (UE) 2026/1744, SPF Économie.
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-02 · ia · `ai-act-article-50-transparence-pme` · https://benjamindebruijne.com/blog/ai-act-article-50-transparence-pme/ · EN https://benjamindebruijne.com/en/blog/ai-act-article-50-transparence-pme/ · LinkedIn : programmé le 03/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-3423661718462050873) · sujet choisi par la routine.
 - 2026-12-01 · automatisation · `extraire-documents-entrants-sans-ressaisie` · https://benjamindebruijne.com/blog/extraire-documents-entrants-sans-ressaisie/ · EN https://benjamindebruijne.com/en/blog/extraire-documents-entrants-sans-ressaisie/ · LinkedIn : programmé le 02/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=7882010451820953624) · sujet choisi par la routine.
 - 2026-11-30 · gxp · `annexe-11-revision-ce-qui-change` · https://benjamindebruijne.com/blog/annexe-11-revision-ce-qui-change/ · EN https://benjamindebruijne.com/en/blog/annexe-11-revision-ce-qui-change/ · LinkedIn : programmé le 01/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=2456761709323438592).
 - 2026-11-26 · construire · `site-entreprise-sept-reglages` · https://benjamindebruijne.com/blog/site-entreprise-sept-reglages/ · EN https://benjamindebruijne.com/en/blog/site-entreprise-sept-reglages/ · LinkedIn : programmé le 27/11 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-1908302651714616714).
