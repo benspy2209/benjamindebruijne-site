@@ -11,7 +11,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+1. **AI Act article 50 : dire que c'est une IA, marquer ce qui est généré** — angle : le volet transparence, qui porte quoi entre fournisseur et déployeur ; couvrir : les quatre obligations des paragraphes 1 à 4, l'échéance du 2 décembre 2026 pour le marquage des systèmes antérieurs au 2 août 2026, la dispense éditoriale du paragraphe 4 ; sources : règlement (UE) 2024/1689, lignes directrices Commission sur l'article 50 (juillet 2026), FAQ Commission, règlement (UE) 2026/1744, SPF Économie.
 
 ## À écrire — construire
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
