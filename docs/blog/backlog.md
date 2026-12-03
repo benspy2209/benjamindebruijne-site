@@ -14,7 +14,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+1. **Mesure et SEO d'un site : cinq étapes avant de changer le design** — angle : avant de refaire le design, installer le socle qui dit ce que le site produit ; couvrir : choisir trois conversions, régler le consentement avant l'outil de mesure, Search Console comme seule source des requêtes, sitemap/robots.txt/noindex/titres, hreflang réciproque sur un site bilingue ; sources : Statbel (enquête TIC), directive 2002/58/CE art. 5(3) et CJUE Planet49, APD (FAQ cookies), CNIL (mesure d'audience exemptée), Google Search Central et aide Search Console. *(sujet choisi par la routine)*
 
 ## Publiés
 - 2026-12-02 · ia · `ai-act-article-50-transparence-pme` · https://benjamindebruijne.com/blog/ai-act-article-50-transparence-pme/ · EN https://benjamindebruijne.com/en/blog/ai-act-article-50-transparence-pme/ · LinkedIn : programmé le 03/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-3423661718462050873) · sujet choisi par la routine.
