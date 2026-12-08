@@ -7,7 +7,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 2. **Change control sur un système validé : rester validé sans tout re-valider** — angle : classer avant d'agir ; couvrir : classification des changements (mineur/majeur/urgence), évaluation d'impact (GxP, données, interfaces), effort de re-test proportionné, mise à jour de la matrice de traçabilité et de la documentation, revue périodique comme filet ; sources : GAMP 5, annexe 11 §10, 21 CFR 11.10(k).
 
 ## À écrire — automatisation
-1. **Intégrations entre outils : sept règles avant de brancher le premier flux** — angle : un flux qui casse en silence coûte plus cher que la corvée qu'il remplace ; couvrir : système maître par donnée, clé stable, sens et fréquence, idempotence, journalisation, gestion de l'échec, registre et contrat sous-traitant ; sources : EUR-Lex RGPD art. 28/30/32, décision d'exécution (UE) 2021/915, APD (registre, PME), CNIL (recommandation journalisation 2021), efacture.belgium.be et peppol.org (flux structuré déjà obligatoire).
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
@@ -16,6 +16,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-08 · automatisation · `integrations-outils-sept-regles` · https://benjamindebruijne.com/blog/integrations-outils-sept-regles/ · EN https://benjamindebruijne.com/en/blog/integrations-outils-sept-regles/ · LinkedIn : programmé le 09/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-4546928122084962711) · sujet choisi par la routine.
 - 2026-12-07 · gxp · `revue-pistes-audit-qui-quoi-frequence` · https://benjamindebruijne.com/blog/revue-pistes-audit-qui-quoi-frequence/ · EN https://benjamindebruijne.com/en/blog/revue-pistes-audit-qui-quoi-frequence/ · LinkedIn : programmé le 08/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=4872734584069375544).
 - 2026-12-03 · construire · `mesure-seo-site-cinq-etapes` · https://benjamindebruijne.com/blog/mesure-seo-site-cinq-etapes/ · EN https://benjamindebruijne.com/en/blog/mesure-seo-site-cinq-etapes/ · LinkedIn : programmé le 04/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=1215802996292996897) · sujet choisi par la routine.
 - 2026-12-02 · ia · `ai-act-article-50-transparence-pme` · https://benjamindebruijne.com/blog/ai-act-article-50-transparence-pme/ · EN https://benjamindebruijne.com/en/blog/ai-act-article-50-transparence-pme/ · LinkedIn : programmé le 03/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-3423661718462050873) · sujet choisi par la routine.
