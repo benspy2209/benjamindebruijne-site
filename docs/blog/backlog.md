@@ -7,7 +7,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 2. **Change control sur un système validé : rester validé sans tout re-valider** — angle : classer avant d'agir ; couvrir : classification des changements (mineur/majeur/urgence), évaluation d'impact (GxP, données, interfaces), effort de re-test proportionné, mise à jour de la matrice de traçabilité et de la documentation, revue périodique comme filet ; sources : GAMP 5, annexe 11 §10, 21 CFR 11.10(k).
 
 ## À écrire — automatisation
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+1. **Intégrations entre outils : sept règles avant de brancher le premier flux** — angle : un flux qui casse en silence coûte plus cher que la corvée qu'il remplace ; couvrir : système maître par donnée, clé stable, sens et fréquence, idempotence, journalisation, gestion de l'échec, registre et contrat sous-traitant ; sources : EUR-Lex RGPD art. 28/30/32, décision d'exécution (UE) 2021/915, APD (registre, PME), CNIL (recommandation journalisation 2021), efacture.belgium.be et peppol.org (flux structuré déjà obligatoire).
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
