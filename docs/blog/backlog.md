@@ -10,7 +10,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+1. **Hébergement en Europe : ce que la mention garantit, et ce qu'elle ne dit pas** — angle : « nos données restent en Europe » n'est pas une réponse au chapitre V du RGPD ; couvrir : pas d'obligation de localisation, adéquation (art. 45) et cadre UE–États-Unis, garanties appropriées (art. 46, clauses 2021/914), accès à distance = transfert, chaîne de sous-traitance (art. 28), demandes d'autorités (art. 48), registre (art. 30) ; sources : EUR-Lex (2016/679, 2021/914, 2024/1689 art. 2§7, C-311/18), Commission (décisions d'adéquation, transferts UE–États-Unis), CNIL (guide AITD 2025, recommandations cloud, Q&R IA générative), APD (recommandation 01/2018, décision 278/2026). — sujet choisi par la routine
 
 ## À écrire — construire
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
