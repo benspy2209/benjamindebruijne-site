@@ -10,12 +10,13 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
-1. **Hébergement en Europe : ce que la mention garantit, et ce qu'elle ne dit pas** — angle : « nos données restent en Europe » n'est pas une réponse au chapitre V du RGPD ; couvrir : pas d'obligation de localisation, adéquation (art. 45) et cadre UE–États-Unis, garanties appropriées (art. 46, clauses 2021/914), accès à distance = transfert, chaîne de sous-traitance (art. 28), demandes d'autorités (art. 48), registre (art. 30) ; sources : EUR-Lex (2016/679, 2021/914, 2024/1689 art. 2§7, C-311/18), Commission (décisions d'adéquation, transferts UE–États-Unis), CNIL (guide AITD 2025, recommandations cloud, Q&R IA générative), APD (recommandation 01/2018, décision 278/2026). — sujet choisi par la routine
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-09 · ia · `hebergement-ue-ia-transferts-donnees` · https://benjamindebruijne.com/blog/hebergement-ue-ia-transferts-donnees/ · EN https://benjamindebruijne.com/en/blog/hebergement-ue-ia-transferts-donnees/ · LinkedIn : programmé le 10/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-1733192993291022961) · sujet choisi par la routine.
 - 2026-12-08 · automatisation · `integrations-outils-sept-regles` · https://benjamindebruijne.com/blog/integrations-outils-sept-regles/ · EN https://benjamindebruijne.com/en/blog/integrations-outils-sept-regles/ · LinkedIn : programmé le 09/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-4546928122084962711) · sujet choisi par la routine.
 - 2026-12-07 · gxp · `revue-pistes-audit-qui-quoi-frequence` · https://benjamindebruijne.com/blog/revue-pistes-audit-qui-quoi-frequence/ · EN https://benjamindebruijne.com/en/blog/revue-pistes-audit-qui-quoi-frequence/ · LinkedIn : programmé le 08/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=4872734584069375544).
 - 2026-12-03 · construire · `mesure-seo-site-cinq-etapes` · https://benjamindebruijne.com/blog/mesure-seo-site-cinq-etapes/ · EN https://benjamindebruijne.com/en/blog/mesure-seo-site-cinq-etapes/ · LinkedIn : programmé le 04/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=1215802996292996897) · sujet choisi par la routine.
