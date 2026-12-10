@@ -13,7 +13,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+1. **Accessibilité d'un site : qui est concerné, et quoi faire en premier** — angle : le commerce électronique est dans le champ depuis le 28 juin 2025, mais ce n'est pas « tous les sites » ; couvrir : champ d'application (liste de services), exigences de l'annexe I section IV pour le commerce électronique, exception de charge disproportionnée (art. 14) et statut des microentreprises (art. 4(5) vs période de transition belge jusqu'au 28 juin 2030), contrôle par l'Inspection économique, état de la norme EN 301 549, méthode en six étapes et six tests manuels ; sources : directive (UE) 2019/882 sur eur-lex.europa.eu, SPF Économie (economie.fgov.be), Commission européenne (digital-strategy.ec.europa.eu), directive (UE) 2016/2102. _(sujet choisi par la routine)_
 
 ## Publiés
 - 2026-12-09 · ia · `hebergement-ue-ia-transferts-donnees` · https://benjamindebruijne.com/blog/hebergement-ue-ia-transferts-donnees/ · EN https://benjamindebruijne.com/en/blog/hebergement-ue-ia-transferts-donnees/ · LinkedIn : programmé le 10/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-1733192993291022961) · sujet choisi par la routine.
