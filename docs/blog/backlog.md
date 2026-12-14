@@ -3,8 +3,7 @@
 Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier sujet de SA file. Un sujet = une ligne : angle, 2-3 points à couvrir, sources à ouvrir.
 
 ## À écrire — gxp
-1. **Qualifier un éditeur SaaS en GxP : les dix questions à poser** — angle : le cloud n'enlève pas la responsabilité du titulaire ; couvrir : évaluation fournisseur selon GAMP 5 (annexe M2), hébergement et localisation des données, gestion des versions imposées, pistes d'audit, sauvegardes/restauration, sous-traitants, accord qualité, audit documentaire vs sur site ; sources : ISPE GAMP 5, ISPE GAMP Good Practice Guide IT Infrastructure Control and Compliance, annexe 11 §3.
-2. **Change control sur un système validé : rester validé sans tout re-valider** — angle : classer avant d'agir ; couvrir : classification des changements (mineur/majeur/urgence), évaluation d'impact (GxP, données, interfaces), effort de re-test proportionné, mise à jour de la matrice de traçabilité et de la documentation, revue périodique comme filet ; sources : GAMP 5, annexe 11 §10, 21 CFR 11.10(k).
+1. **Change control sur un système validé : rester validé sans tout re-valider** — angle : classer avant d'agir ; couvrir : classification des changements (mineur/majeur/urgence), évaluation d'impact (GxP, données, interfaces), effort de re-test proportionné, mise à jour de la matrice de traçabilité et de la documentation, revue périodique comme filet ; sources : GAMP 5, annexe 11 §10, 21 CFR 11.10(k).
 
 ## À écrire — automatisation
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
@@ -16,6 +15,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-14 · gxp · `qualifier-editeur-saas-gxp-dix-questions` · https://benjamindebruijne.com/blog/qualifier-editeur-saas-gxp-dix-questions/ · EN https://benjamindebruijne.com/en/blog/qualifier-editeur-saas-gxp-dix-questions/ · LinkedIn : programmé le 15/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=1618945321483192716).
 - 2026-12-10 · construire · `accessibilite-site-qui-est-concerne` · https://benjamindebruijne.com/blog/accessibilite-site-qui-est-concerne/ · EN https://benjamindebruijne.com/en/blog/accessibilite-site-qui-est-concerne/ · LinkedIn : programmé le 11/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-3980904664603341440) · sujet choisi par la routine.
 - 2026-12-09 · ia · `hebergement-ue-ia-transferts-donnees` · https://benjamindebruijne.com/blog/hebergement-ue-ia-transferts-donnees/ · EN https://benjamindebruijne.com/en/blog/hebergement-ue-ia-transferts-donnees/ · LinkedIn : programmé le 10/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-1733192993291022961) · sujet choisi par la routine.
 - 2026-12-08 · automatisation · `integrations-outils-sept-regles` · https://benjamindebruijne.com/blog/integrations-outils-sept-regles/ · EN https://benjamindebruijne.com/en/blog/integrations-outils-sept-regles/ · LinkedIn : programmé le 09/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-4546928122084962711) · sujet choisi par la routine.
