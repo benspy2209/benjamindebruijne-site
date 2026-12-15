@@ -6,7 +6,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 1. **Change control sur un système validé : rester validé sans tout re-valider** — angle : classer avant d'agir ; couvrir : classification des changements (mineur/majeur/urgence), évaluation d'impact (GxP, données, interfaces), effort de re-test proportionné, mise à jour de la matrice de traçabilité et de la documentation, revue périodique comme filet ; sources : GAMP 5, annexe 11 §10, 21 CFR 11.10(k).
 
 ## À écrire — automatisation
-1. **Un CRM qui se remplit tout seul : automatiser le suivi commercial** — angle : remplir le CRM par les traces plutôt que par la saisie ; couvrir : ce que le CRM doit répondre, création de fiche depuis les traces, un seul enregistrement par personne, une seule place pour l'étape suivante, score qui trie mais ne décide pas, purge automatique ; sources : SPF Économie (art. XII.13 CDE, opt-in courriel), RGPD art. 6.1.f / 21 / 22 / 5 / 30 (EUR-Lex), APD (droit d'opposition, décision 25/2020), CNIL référentiel 2021 gestion des activités commerciales (durées).
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
@@ -15,6 +15,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-15 · automatisation · `crm-pme-suivi-commercial-automatiser` · https://benjamindebruijne.com/blog/crm-pme-suivi-commercial-automatiser/ · EN https://benjamindebruijne.com/en/blog/crm-pme-suivi-commercial-automatiser/ · LinkedIn : programmé le 16/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-8849522667157434683) · sujet choisi par la routine.
 - 2026-12-14 · gxp · `qualifier-editeur-saas-gxp-dix-questions` · https://benjamindebruijne.com/blog/qualifier-editeur-saas-gxp-dix-questions/ · EN https://benjamindebruijne.com/en/blog/qualifier-editeur-saas-gxp-dix-questions/ · LinkedIn : programmé le 15/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=1618945321483192716).
 - 2026-12-10 · construire · `accessibilite-site-qui-est-concerne` · https://benjamindebruijne.com/blog/accessibilite-site-qui-est-concerne/ · EN https://benjamindebruijne.com/en/blog/accessibilite-site-qui-est-concerne/ · LinkedIn : programmé le 11/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-3980904664603341440) · sujet choisi par la routine.
 - 2026-12-09 · ia · `hebergement-ue-ia-transferts-donnees` · https://benjamindebruijne.com/blog/hebergement-ue-ia-transferts-donnees/ · EN https://benjamindebruijne.com/en/blog/hebergement-ue-ia-transferts-donnees/ · LinkedIn : programmé le 10/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-1733192993291022961) · sujet choisi par la routine.
