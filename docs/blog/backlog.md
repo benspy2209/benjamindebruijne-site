@@ -6,7 +6,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 1. **Change control sur un système validé : rester validé sans tout re-valider** — angle : classer avant d'agir ; couvrir : classification des changements (mineur/majeur/urgence), évaluation d'impact (GxP, données, interfaces), effort de re-test proportionné, mise à jour de la matrice de traçabilité et de la documentation, revue périodique comme filet ; sources : GAMP 5, annexe 11 §10, 21 CFR 11.10(k).
 
 ## À écrire — automatisation
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+1. **Un CRM qui se remplit tout seul : automatiser le suivi commercial** — angle : remplir le CRM par les traces plutôt que par la saisie ; couvrir : ce que le CRM doit répondre, création de fiche depuis les traces, un seul enregistrement par personne, une seule place pour l'étape suivante, score qui trie mais ne décide pas, purge automatique ; sources : SPF Économie (art. XII.13 CDE, opt-in courriel), RGPD art. 6.1.f / 21 / 22 / 5 / 30 (EUR-Lex), APD (droit d'opposition, décision 25/2020), CNIL référentiel 2021 gestion des activités commerciales (durées).
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
