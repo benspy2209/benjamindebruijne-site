@@ -9,12 +9,13 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
-1. **Choisir un LLM pour l'entreprise : six questions avant la démo** — angle : cadrer la tâche et le contrat avant de comparer des outils, sans nommer d'éditeur ; couvrir : étape et livrable, critère de réussite mesurable, données qui entrent et qui n'entrent jamais, rôle AI Act (fournisseur/déployeur, art. 3 et 25), contrat RGPD (art. 28, clauses types 2021/915, réutilisation pour entraînement), réversibilité ; sources : règlement (UE) 2024/1689, règlement (UE) 2026/1744, RGPD art. 28, décision 2021/915, CNIL, Statbel. (sujet choisi par la routine)
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-16 · ia · `choisir-un-llm-six-questions` · https://benjamindebruijne.com/blog/choisir-un-llm-six-questions/ · EN https://benjamindebruijne.com/en/blog/choisir-un-llm-six-questions/ · LinkedIn : programmé le 17/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=1295316143345648388) · sujet choisi par la routine.
 - 2026-12-15 · automatisation · `crm-pme-suivi-commercial-automatiser` · https://benjamindebruijne.com/blog/crm-pme-suivi-commercial-automatiser/ · EN https://benjamindebruijne.com/en/blog/crm-pme-suivi-commercial-automatiser/ · LinkedIn : programmé le 16/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-8849522667157434683) · sujet choisi par la routine.
 - 2026-12-14 · gxp · `qualifier-editeur-saas-gxp-dix-questions` · https://benjamindebruijne.com/blog/qualifier-editeur-saas-gxp-dix-questions/ · EN https://benjamindebruijne.com/en/blog/qualifier-editeur-saas-gxp-dix-questions/ · LinkedIn : programmé le 15/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=1618945321483192716).
 - 2026-12-10 · construire · `accessibilite-site-qui-est-concerne` · https://benjamindebruijne.com/blog/accessibilite-site-qui-est-concerne/ · EN https://benjamindebruijne.com/en/blog/accessibilite-site-qui-est-concerne/ · LinkedIn : programmé le 11/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-3980904664603341440) · sujet choisi par la routine.
