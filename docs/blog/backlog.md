@@ -3,7 +3,7 @@
 Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier sujet de SA file. Un sujet = une ligne : angle, 2-3 points à couvrir, sources à ouvrir.
 
 ## À écrire — gxp
-1. **Change control sur un système validé : rester validé sans tout re-valider** — angle : classer avant d'agir ; couvrir : classification des changements (mineur/majeur/urgence), évaluation d'impact (GxP, données, interfaces), effort de re-test proportionné, mise à jour de la matrice de traçabilité et de la documentation, revue périodique comme filet ; sources : GAMP 5, annexe 11 §10, 21 CFR 11.10(k).
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — automatisation
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
@@ -15,6 +15,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-21 · gxp · `change-control-systeme-valide-classer` · https://benjamindebruijne.com/blog/change-control-systeme-valide-classer/ · EN https://benjamindebruijne.com/en/blog/change-control-systeme-valide-classer/ · LinkedIn : programmé le 22/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-6668238072140248848).
 - 2026-12-17 · construire · `reversibilite-projet-digital-recuperer` · https://benjamindebruijne.com/blog/reversibilite-projet-digital-recuperer/ · EN https://benjamindebruijne.com/en/blog/reversibilite-projet-digital-recuperer/ · LinkedIn : programmé le 18/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6937754106980289009) · sujet choisi par la routine.
 - 2026-12-16 · ia · `choisir-un-llm-six-questions` · https://benjamindebruijne.com/blog/choisir-un-llm-six-questions/ · EN https://benjamindebruijne.com/en/blog/choisir-un-llm-six-questions/ · LinkedIn : programmé le 17/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=1295316143345648388) · sujet choisi par la routine.
 - 2026-12-15 · automatisation · `crm-pme-suivi-commercial-automatiser` · https://benjamindebruijne.com/blog/crm-pme-suivi-commercial-automatiser/ · EN https://benjamindebruijne.com/en/blog/crm-pme-suivi-commercial-automatiser/ · LinkedIn : programmé le 16/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-8849522667157434683) · sujet choisi par la routine.
