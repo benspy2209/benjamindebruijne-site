@@ -6,7 +6,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — automatisation
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+- Archivage et conservation des documents d'une PME belge : dix ans, trois garanties, automatiser le classement à l'arrivée · points : durée et point de départ du délai, les trois garanties de la facture, méthode et purge RGPD · sources : finances.belgium.be (Comptabilité et facturation, Contrôle), efacture.belgium.be, EUR-Lex (RGPD art. 5 et 32), cnil.fr · sujet choisi par la routine
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
