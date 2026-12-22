@@ -6,7 +6,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — automatisation
-- Archivage et conservation des documents d'une PME belge : dix ans, trois garanties, automatiser le classement à l'arrivée · points : durée et point de départ du délai, les trois garanties de la facture, méthode et purge RGPD · sources : finances.belgium.be (Comptabilité et facturation, Contrôle), efacture.belgium.be, EUR-Lex (RGPD art. 5 et 32), cnil.fr · sujet choisi par la routine
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
@@ -15,6 +15,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-22 · automatisation · `archiver-documents-pme-dix-ans` · https://benjamindebruijne.com/blog/archiver-documents-pme-dix-ans/ · EN https://benjamindebruijne.com/en/blog/archiver-documents-pme-dix-ans/ · LinkedIn : programmé le 23/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=3312380287629937518) · sujet choisi par la routine.
 - 2026-12-21 · gxp · `change-control-systeme-valide-classer` · https://benjamindebruijne.com/blog/change-control-systeme-valide-classer/ · EN https://benjamindebruijne.com/en/blog/change-control-systeme-valide-classer/ · LinkedIn : programmé le 22/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-6668238072140248848).
 - 2026-12-17 · construire · `reversibilite-projet-digital-recuperer` · https://benjamindebruijne.com/blog/reversibilite-projet-digital-recuperer/ · EN https://benjamindebruijne.com/en/blog/reversibilite-projet-digital-recuperer/ · LinkedIn : programmé le 18/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6937754106980289009) · sujet choisi par la routine.
 - 2026-12-16 · ia · `choisir-un-llm-six-questions` · https://benjamindebruijne.com/blog/choisir-un-llm-six-questions/ · EN https://benjamindebruijne.com/en/blog/choisir-un-llm-six-questions/ · LinkedIn : programmé le 17/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=1295316143345648388) · sujet choisi par la routine.
