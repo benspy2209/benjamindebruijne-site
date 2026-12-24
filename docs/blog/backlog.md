@@ -12,7 +12,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+- Sauvegardes d'un site ou d'une application : ce qui compte, c'est la restauration — angle : périmètre (base, fichiers déposés, config, DNS), perte et arrêt acceptables, règle 3-2-1 et copie hors ligne, test de restauration chronométré, preuve écrite ; sources : RGPD art. 32 et 33 (eur-lex.europa.eu), art. 28 et clauses contractuelles types (décision (UE) 2021/915), guide sécurité CNIL (cnil.fr), formulaires de notification APD (autoriteprotectiondonnees.be).
 
 ## Publiés
 - 2026-12-23 · ia · `ai-act-haut-risque-reporte-2027` · https://benjamindebruijne.com/blog/ai-act-haut-risque-reporte-2027/ · EN https://benjamindebruijne.com/en/blog/ai-act-haut-risque-reporte-2027/ · LinkedIn : programmé le 24/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=5634207786969155617) · sujet choisi par la routine.
