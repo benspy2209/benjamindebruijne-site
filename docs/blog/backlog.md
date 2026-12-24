@@ -12,9 +12,10 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
-- Sauvegardes d'un site ou d'une application : ce qui compte, c'est la restauration — angle : périmètre (base, fichiers déposés, config, DNS), perte et arrêt acceptables, règle 3-2-1 et copie hors ligne, test de restauration chronométré, preuve écrite ; sources : RGPD art. 32 et 33 (eur-lex.europa.eu), art. 28 et clauses contractuelles types (décision (UE) 2021/915), guide sécurité CNIL (cnil.fr), formulaires de notification APD (autoriteprotectiondonnees.be).
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-24 · construire · `sauvegardes-site-tester-restauration` · https://benjamindebruijne.com/blog/sauvegardes-site-tester-restauration/ · EN https://benjamindebruijne.com/en/blog/sauvegardes-site-tester-restauration/ · LinkedIn : programmé le 25/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6045395275471667404) · sujet choisi par la routine.
 - 2026-12-23 · ia · `ai-act-haut-risque-reporte-2027` · https://benjamindebruijne.com/blog/ai-act-haut-risque-reporte-2027/ · EN https://benjamindebruijne.com/en/blog/ai-act-haut-risque-reporte-2027/ · LinkedIn : programmé le 24/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=5634207786969155617) · sujet choisi par la routine.
 - 2026-12-22 · automatisation · `archiver-documents-pme-dix-ans` · https://benjamindebruijne.com/blog/archiver-documents-pme-dix-ans/ · EN https://benjamindebruijne.com/en/blog/archiver-documents-pme-dix-ans/ · LinkedIn : programmé le 23/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=3312380287629937518) · sujet choisi par la routine.
 - 2026-12-21 · gxp · `change-control-systeme-valide-classer` · https://benjamindebruijne.com/blog/change-control-systeme-valide-classer/ · EN https://benjamindebruijne.com/en/blog/change-control-systeme-valide-classer/ · LinkedIn : programmé le 22/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-6668238072140248848).
