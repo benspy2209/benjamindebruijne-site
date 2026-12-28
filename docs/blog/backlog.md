@@ -3,7 +3,7 @@
 Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier sujet de SA file. Un sujet = une ligne : angle, 2-3 points à couvrir, sources à ouvrir.
 
 ## À écrire — gxp
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+- Former les utilisateurs d'un système GxP : qualification, accès et preuve de formation. Points : annexe 11 (Personnel, qualifications/accès/responsabilités), chapitre 2 du volume 4 (formation continue, efficacité évaluée), 21 CFR 211.25(a) et 11.10(i), PIC/S PI 041-1, MHRA data integrity 2018, projet de révision de l'annexe 11. Sources : health.ec.europa.eu, fda.gov, picscheme.org, gov.uk, ispe.org.
 
 ## À écrire — automatisation
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
