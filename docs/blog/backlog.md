@@ -3,7 +3,7 @@
 Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier sujet de SA file. Un sujet = une ligne : angle, 2-3 points à couvrir, sources à ouvrir.
 
 ## À écrire — gxp
-- Former les utilisateurs d'un système GxP : qualification, accès et preuve de formation. Points : annexe 11 (Personnel, qualifications/accès/responsabilités), chapitre 2 du volume 4 (formation continue, efficacité évaluée), 21 CFR 211.25(a) et 11.10(i), PIC/S PI 041-1, MHRA data integrity 2018, projet de révision de l'annexe 11. Sources : health.ec.europa.eu, fda.gov, picscheme.org, gov.uk, ispe.org.
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — automatisation
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
@@ -15,6 +15,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-28 · gxp · `former-utilisateurs-systeme-gxp` · https://benjamindebruijne.com/blog/former-utilisateurs-systeme-gxp/ · EN https://benjamindebruijne.com/en/blog/former-utilisateurs-systeme-gxp/ · LinkedIn : programmé le 29/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-8493827270685145759) · sujet choisi par la routine.
 - 2026-12-24 · construire · `sauvegardes-site-tester-restauration` · https://benjamindebruijne.com/blog/sauvegardes-site-tester-restauration/ · EN https://benjamindebruijne.com/en/blog/sauvegardes-site-tester-restauration/ · LinkedIn : programmé le 25/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6045395275471667404) · sujet choisi par la routine.
 - 2026-12-23 · ia · `ai-act-haut-risque-reporte-2027` · https://benjamindebruijne.com/blog/ai-act-haut-risque-reporte-2027/ · EN https://benjamindebruijne.com/en/blog/ai-act-haut-risque-reporte-2027/ · LinkedIn : programmé le 24/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=5634207786969155617) · sujet choisi par la routine.
 - 2026-12-22 · automatisation · `archiver-documents-pme-dix-ans` · https://benjamindebruijne.com/blog/archiver-documents-pme-dix-ans/ · EN https://benjamindebruijne.com/en/blog/archiver-documents-pme-dix-ans/ · LinkedIn : programmé le 23/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=3312380287629937518) · sujet choisi par la routine.
