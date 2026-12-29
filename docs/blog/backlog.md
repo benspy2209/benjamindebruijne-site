@@ -6,7 +6,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — automatisation
-- `facture-electronique-preparer-2030` · Après l'obligation belge de janvier 2026, ce que le paquet européen ViDA ajoute (déclaration numérique transfrontalière 2030) et les décisions à prendre maintenant · Points : état du droit en 2026 (obligation belge, Peppol BIS/EN 16931), ce qu'ajoute la directive (UE) 2025/516, méthode en six étapes · Sources : efacture.belgium.be, eur-lex.europa.eu (32025L0516), taxation-customs.ec.europa.eu, peppol.org · sujet choisi par la routine.
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
@@ -15,6 +15,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-29 · automatisation · `facture-electronique-preparer-2030` · https://benjamindebruijne.com/blog/facture-electronique-preparer-2030/ · EN https://benjamindebruijne.com/en/blog/facture-electronique-preparer-2030/ · LinkedIn : programmé le 30/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6060237549767118499) · sujet choisi par la routine.
 - 2026-12-28 · gxp · `former-utilisateurs-systeme-gxp` · https://benjamindebruijne.com/blog/former-utilisateurs-systeme-gxp/ · EN https://benjamindebruijne.com/en/blog/former-utilisateurs-systeme-gxp/ · LinkedIn : programmé le 29/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-8493827270685145759) · sujet choisi par la routine.
 - 2026-12-24 · construire · `sauvegardes-site-tester-restauration` · https://benjamindebruijne.com/blog/sauvegardes-site-tester-restauration/ · EN https://benjamindebruijne.com/en/blog/sauvegardes-site-tester-restauration/ · LinkedIn : programmé le 25/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6045395275471667404) · sujet choisi par la routine.
 - 2026-12-23 · ia · `ai-act-haut-risque-reporte-2027` · https://benjamindebruijne.com/blog/ai-act-haut-risque-reporte-2027/ · EN https://benjamindebruijne.com/en/blog/ai-act-haut-risque-reporte-2027/ · LinkedIn : programmé le 24/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=5634207786969155617) · sujet choisi par la routine.
