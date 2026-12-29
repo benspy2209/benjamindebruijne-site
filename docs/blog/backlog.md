@@ -6,7 +6,7 @@ Une file par rubrique (voir GUIDE §1 et §9). Chaque routine prend le premier s
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — automatisation
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+- `facture-electronique-preparer-2030` · Après l'obligation belge de janvier 2026, ce que le paquet européen ViDA ajoute (déclaration numérique transfrontalière 2030) et les décisions à prendre maintenant · Points : état du droit en 2026 (obligation belge, Peppol BIS/EN 16931), ce qu'ajoute la directive (UE) 2025/516, méthode en six étapes · Sources : efacture.belgium.be, eur-lex.europa.eu (32025L0516), taxation-customs.ec.europa.eu, peppol.org · sujet choisi par la routine.
 
 ## À écrire — ia
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
