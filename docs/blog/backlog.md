@@ -9,12 +9,13 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
-- AIPD et IA : quand l'article 35 du RGPD impose une analyse d'impact avant de brancher un assistant sur des données. Points : les trois familles de l'article 35.3 et le considérant 91 ; la liste belge de l'APD (décision 01/2019) ; les quatre volets de l'article 35.7 ; distinction avec l'article 27 de l'AI Act. Sources : eur-lex.europa.eu (règlements 2016/679, 2024/1689, 2026/1744), autoriteprotectiondonnees.be, cnil.fr.
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-30 · ia · `aipd-ia-pme-quand-obligatoire` · https://benjamindebruijne.com/blog/aipd-ia-pme-quand-obligatoire/ · EN https://benjamindebruijne.com/en/blog/aipd-ia-pme-quand-obligatoire/ · LinkedIn : programmé le 31/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=436596607255398727) · sujet choisi par la routine.
 - 2026-12-29 · automatisation · `facture-electronique-preparer-2030` · https://benjamindebruijne.com/blog/facture-electronique-preparer-2030/ · EN https://benjamindebruijne.com/en/blog/facture-electronique-preparer-2030/ · LinkedIn : programmé le 30/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6060237549767118499) · sujet choisi par la routine.
 - 2026-12-28 · gxp · `former-utilisateurs-systeme-gxp` · https://benjamindebruijne.com/blog/former-utilisateurs-systeme-gxp/ · EN https://benjamindebruijne.com/en/blog/former-utilisateurs-systeme-gxp/ · LinkedIn : programmé le 29/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-8493827270685145759) · sujet choisi par la routine.
 - 2026-12-24 · construire · `sauvegardes-site-tester-restauration` · https://benjamindebruijne.com/blog/sauvegardes-site-tester-restauration/ · EN https://benjamindebruijne.com/en/blog/sauvegardes-site-tester-restauration/ · LinkedIn : programmé le 25/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6045395275471667404) · sujet choisi par la routine.
