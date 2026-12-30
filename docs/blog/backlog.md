@@ -9,7 +9,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — ia
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+- AIPD et IA : quand l'article 35 du RGPD impose une analyse d'impact avant de brancher un assistant sur des données. Points : les trois familles de l'article 35.3 et le considérant 91 ; la liste belge de l'APD (décision 01/2019) ; les quatre volets de l'article 35.7 ; distinction avec l'article 27 de l'AI Act. Sources : eur-lex.europa.eu (règlements 2016/679, 2024/1689, 2026/1744), autoriteprotectiondonnees.be, cnil.fr.
 
 ## À écrire — construire
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
