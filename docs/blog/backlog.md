@@ -12,9 +12,10 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
-- Bandeau cookies avant la mise en ligne : inventaire des traceurs, tri par finalité, suppression avant demande, refus aussi simple que l'acceptation, mesure d'audience non exemptée en Belgique. Sources : directive 2002/58/CE art. 5.3 et CJUE C-673/17 (eur-lex), pages cookies de l'APD, recommandation cookies de la CNIL, SWD(2025) 836 et COM(2025) 837. (sujet choisi par la routine)
+_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## Publiés
+- 2026-12-31 · construire · `bandeau-cookies-site-mise-en-ligne` · https://benjamindebruijne.com/blog/bandeau-cookies-site-mise-en-ligne/ · EN https://benjamindebruijne.com/en/blog/bandeau-cookies-site-mise-en-ligne/ · LinkedIn : programmé le 01/01 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=3366667689306574053) · sujet choisi par la routine.
 - 2026-12-30 · ia · `aipd-ia-pme-quand-obligatoire` · https://benjamindebruijne.com/blog/aipd-ia-pme-quand-obligatoire/ · EN https://benjamindebruijne.com/en/blog/aipd-ia-pme-quand-obligatoire/ · LinkedIn : programmé le 31/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=436596607255398727) · sujet choisi par la routine.
 - 2026-12-29 · automatisation · `facture-electronique-preparer-2030` · https://benjamindebruijne.com/blog/facture-electronique-preparer-2030/ · EN https://benjamindebruijne.com/en/blog/facture-electronique-preparer-2030/ · LinkedIn : programmé le 30/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=6060237549767118499) · sujet choisi par la routine.
 - 2026-12-28 · gxp · `former-utilisateurs-systeme-gxp` · https://benjamindebruijne.com/blog/former-utilisateurs-systeme-gxp/ · EN https://benjamindebruijne.com/en/blog/former-utilisateurs-systeme-gxp/ · LinkedIn : programmé le 29/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=-8493827270685145759) · sujet choisi par la routine.
