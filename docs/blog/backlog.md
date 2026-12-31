@@ -12,7 +12,7 @@ _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 _(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
 
 ## À écrire — construire
-_(file vide : la prochaine routine choisit son sujet selon le GUIDE §9)_
+- Bandeau cookies avant la mise en ligne : inventaire des traceurs, tri par finalité, suppression avant demande, refus aussi simple que l'acceptation, mesure d'audience non exemptée en Belgique. Sources : directive 2002/58/CE art. 5.3 et CJUE C-673/17 (eur-lex), pages cookies de l'APD, recommandation cookies de la CNIL, SWD(2025) 836 et COM(2025) 837. (sujet choisi par la routine)
 
 ## Publiés
 - 2026-12-30 · ia · `aipd-ia-pme-quand-obligatoire` · https://benjamindebruijne.com/blog/aipd-ia-pme-quand-obligatoire/ · EN https://benjamindebruijne.com/en/blog/aipd-ia-pme-quand-obligatoire/ · LinkedIn : programmé le 31/12 à 08:30 Europe/Brussels (Metricool, https://app.metricool.com/planner/calendar?blogId=6408500&openWithPostUuid=436596607255398727) · sujet choisi par la routine.
